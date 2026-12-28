@@ -1,0 +1,39 @@
+ok   K_1 v K_3,3 has C(4+3,2)-6 = 15 edges and no K_6
+ok      without edge (0, 1) it is realised in R^4
+ok      without edge (1, 4) it is realised in R^4
+ok      numerical minimisation in R^4, non-adjacent points at distance >= 1/2: residual 3.0e-04 for the graph, 1.0e-18 without one edge
+ok   K_2 v K_3,3 has C(5+3,2)-6 = 22 edges and no K_7
+ok      without edge (0, 1) it is realised in R^5
+ok      without edge (0, 2) it is realised in R^5
+ok      without edge (2, 5) it is realised in R^5
+ok      numerical minimisation in R^5, non-adjacent points at distance >= 1/2: residual 1.8e-04 for the graph, 6.4e-18 without one edge
+ok   K_3 v K_3,3 has C(6+3,2)-6 = 30 edges and no K_8
+ok      without edge (0, 1) it is realised in R^6
+ok      without edge (0, 3) it is realised in R^6
+ok      without edge (3, 6) it is realised in R^6
+ok      numerical minimisation in R^6, non-adjacent points at distance >= 1/2: residual 1.2e-04 for the graph, 7.6e-17 without one edge
+ok   K_4 v K_3,3 has C(7+3,2)-6 = 39 edges and no K_9
+ok      without edge (0, 1) it is realised in R^7
+ok      without edge (0, 4) it is realised in R^7
+ok      without edge (4, 7) it is realised in R^7
+ok      numerical minimisation in R^7, non-adjacent points at distance >= 1/2: residual 8.4e-05 for the graph, 6.0e-18 without one edge
+ok   K_0 v P_5 has 4 edges and none of the excluded subgraphs of Theorem 2
+ok      numerical minimisation on the sphere in R^2: residual 0.0414
+ok   K_1 v P_5 has 9 edges and none of the excluded subgraphs of Theorem 2
+ok      numerical minimisation on the sphere in R^3: residual 0.0400
+ok   K_2 v P_5 has 15 edges and none of the excluded subgraphs of Theorem 2
+ok      numerical minimisation on the sphere in R^4: residual 0.0386
+ok   K_3 v P_5 has 22 edges and none of the excluded subgraphs of Theorem 2
+ok      numerical minimisation on the sphere in R^5: residual 0.0373
+ok   verifier accepts a correct placement of K_2 v P_4 on the sphere in R^4
+ok      rejects it after moving one point by about 1e-6
+ok      rejects it when two non-adjacent vertices coincide
+ok      rejects it when a vertex is missing
+ok   the algorithm refuses K_6 in R^4
+ok   the algorithm refuses K_1 v K_{3,3} in R^4
+ok   the algorithm refuses K_2 v P_5 on the sphere in R^4
+ok   the algorithm refuses K_1 v K_3,3 on the sphere in R^4
+ok   the algorithm refuses K_3 v P_5 on the sphere in R^5
+ok   the algorithm refuses K_2 v K_3,3 on the sphere in R^5
+controls embedded and verified: {'space': 0, 'sphere': 0, 'excluded': 0} failures: 0 random choices repeated: {} time 11 s
+steps used: {'S cone': 19, 'S exception 3,6': 4, 'S poles': 7, 'S small': 8}

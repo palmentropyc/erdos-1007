@@ -1,0 +1,41 @@
+      45 out/c3.g6
+     962 out/c4.g6
+   16346 out/c5.g6
+  453692 out/c6.g6
+ 2471798 out/conn15.g6
+      68 out/o3.g6
+    2222 out/o4.g6
+   48772 out/o5.g6
+ 2993905 total
+d=3 edges <= 8 {'graphs': 45, 'C': 10, 'B': 1, 'A': 2, 'D graphs': 24, 'D pairs': 103, 'cone': 1, 'low degree': 7, 'pair in E4': 4, 'pair in E1': 2, 'pair in E5': 2, 'pair in E3': 1} violations: {} 0 s
+d=4 edges <= 15 {'graphs': 962, 'C': 18, 'B': 1, 'A': 3, 'eq 0': 1, 'D graphs': 265, 'D pairs': 1321, 'cone': 20, 'eq A, one more vertex': 4, 'eq C, matching': 20, 'eq C, K v P5': 1, 'eq C, K v K33': 1, 'eq B': 3, 'eq D pairs': 3684, 'eq D': 579, 'eq cone': 9, 'low degree': 6, 'eq D, 2d vertices': 5, 'pair in E2': 1, 'eq D, 9 vertices, K_5-K_3': 1, 'eq D, 9 vertices, K_4': 4, 'eq low degree': 21} violations: {} 0 s
+d=5 edges <= 22 {'graphs': 16346, 'C': 29, 'B': 1, 'A': 4, 'low degree': 82, 'D graphs': 4021, 'D pairs': 21849, 'cone': 127, 'eq A, one more vertex': 4, 'eq C, matching': 31, 'eq C, K v P5': 1, 'eq C, K v K33': 1, 'eq B': 4, 'eq D pairs': 85358, 'eq D': 11638, 'eq cone': 136, 'eq D, 2d vertices': 1, 'eq low degree': 266} violations: {} 7 s
+d=6 edges <= 30 {'graphs': 453692, 'C': 46, 'B': 1, 'A': 4, 'cone': 1228, 'D graphs': 96815, 'D pairs': 678207, 'eq A, one more vertex': 4, 'eq C, matching': 37, 'eq C, K v P5': 1, 'eq C, K v K33': 1, 'eq B': 4, 'low degree': 60, 'eq cone': 1814, 'eq D pairs': 2563769, 'eq D': 345828, 'eq low degree': 7849} violations: {} 109 s
+d=3 edges <= 9 {'graphs': 68, 'A': 1, 'D graphs': 55, 'D pairs': 314, 'cone': 2, 'low degree': 4} violations: {'A': 3, 'D not in the list': 76, 'B': 3, 'D edges': 164} 0 s
+g6 embedded and verified: {'space': 0, 'sphere': 42, 'excluded': 3} failures: 0 random choices repeated: {} time 0 s
+steps used: {'S cone': 1, 'S d=2': 95, 'S exception 3,6': 6, 'S exception E3': 1, 'S exception E5': 2, 'S low degree': 7, 'S poles': 94, 'S small': 10}
+d=4 edges <= 16 {'graphs': 2222, 'eq A, one more vertex': 8, 'eq C, matching': 8, 'eq C, K v K33': 1, 'eq D pairs': 14162, 'eq D': 2095, 'eq cone': 34, 'eq D, 2d vertices': 22, 'eq B': 4, 'eq D, 9 vertices, K_5-K_3': 15, 'eq D, 9 vertices, K_4': 27, 'eq D, not covered': 8} violations: {'eq A, one more vertex': 8, 'eq C, K v K33': 1, 'eq cone': 31, 'eq B': 4, 'eq D': 546, 'eq D, 9 vertices, K_5-K_3': 12, 'eq D, 9 vertices, K_4': 21, 'eq D, not covered': 8} 0 s
+g6 embedded and verified: {'space': 960, 'sphere': 948, 'excluded': 16} failures: 0 random choices repeated: {} time 6 s
+steps used: {'R K_{d-2} v P_5': 1, 'R book': 3, 'R book and one vertex, 0 of T': 1, 'R book and one vertex, 1 of T': 1, 'R book and one vertex, 2 of T': 1, 'R book and one vertex, 3 of T': 1, 'R clique and two vertices, common missing vertex': 3, 'R clique, free vertex': 1, 'S cone': 60, 'S d=2': 16394, 'S equality exception 4,8': 12, 'S equality exception 4,9, case 1': 10, 'S equality exception 4,9, case 2': 2, 'S equality, d+3 vertices, matching': 40, 'S equality, poles': 7344, 'S exception 3,6': 196, 'S exception 4,8': 2, 'S exception E3': 202, 'S exception E5': 348, 'S low degree': 514, 'S poles': 19032, 'S small': 5468}
+d=5 edges <= 23 {'graphs': 48772, 'eq A, one more vertex': 8, 'eq C, matching': 11, 'eq C, K v K33': 1, 'eq cone': 337, 'eq D pairs': 314292, 'eq D': 48402, 'eq D, not covered': 6, 'eq D, 2d vertices': 7} violations: {'eq A, one more vertex': 8, 'eq C, K v K33': 1, 'eq cone': 309, 'eq D, not covered': 6} 7 s
+g6 embedded and verified: {'space': 16344, 'sphere': 16331, 'excluded': 17} failures: 0 random choices repeated: {'two points closer than 1e-5': 2} time 138 s
+steps used: {'R K_{d-2} v P_5': 1, 'R book': 3, 'R book and one vertex, 0 of T': 1, 'R book and one vertex, 1 of T': 1, 'R book and one vertex, 2 of T': 1, 'R book and one vertex, 3 of T': 1, 'R clique and two vertices, common missing vertex': 3, 'R clique and two vertices, disjoint missing sets': 1, 'R clique, free vertex': 1, 'S cone': 588, 'S d=2': 1538, 'S equality exception 5,10': 2, 'S equality, d+3 vertices, matching': 62, 'S equality, poles': 170730, 'S exception 3,6': 12, 'S exception 4,8': 2, 'S low degree': 12168, 'S poles': 198322, 'S small': 135259}
+g6 embedded and verified: {'space': 151228, 'sphere': 151226, 'excluded': 6} failures: 0 random choices repeated: {'two points closer than 1e-5': 3} time 340 s
+steps used: {'R clique and two vertices, common missing vertex': 1, 'R clique and two vertices, disjoint missing sets': 1, 'S cone': 2140, 'S d=2': 10, 'S equality, d+3 vertices, matching': 24, 'S equality, poles': 230379, 'S low degree': 8230, 'S poles': 75012, 'S small': 2576}
+g6 embedded and verified: {'space': 151231, 'sphere': 151227, 'excluded': 4} failures: 0 random choices repeated: {'two points closer than 1e-5': 3} time 333 s
+steps used: {'R K_{d-2} v P_5': 1, 'R book': 1, 'R book and one vertex, 1 of T': 1, 'R clique and two vertices, common missing vertex': 1, 'S cone': 2148, 'S d=2': 8, 'S equality, d+3 vertices, matching': 28, 'S equality, poles': 230701, 'S low degree': 8362, 'S poles': 74780, 'S small': 2644}
+g6 embedded and verified: {'space': 151231, 'sphere': 151224, 'excluded': 7} failures: 0 random choices repeated: {'two points closer than 1e-5': 1} time 336 s
+steps used: {'R book': 2, 'R book and one vertex, 0 of T': 1, 'R book and one vertex, 2 of T': 1, 'R book and one vertex, 3 of T': 1, 'R clique and two vertices, common missing vertex': 1, 'R clique, free vertex': 1, 'S cone': 2164, 'S d=2': 14, 'S equality, d+3 vertices, matching': 22, 'S equality, poles': 230583, 'S low degree': 8460, 'S poles': 74720, 'S small': 2564}
+g6 embedded and verified: {'space': 823932, 'sphere': 823823, 'excluded': 109} failures: 0 random choices repeated: {'two points closer than 1e-5': 7} time 1536 s
+steps used: {'R book': 27, 'R book and one vertex, 1 of T': 1, 'R book and one vertex, 2 of T': 1, 'R book and one vertex, 3 of T': 1, 'R clique, free vertex': 78, 'R clique, no free vertex, 0 of large degree': 1, 'R component with d-1 edges': 5, 'R component, simplex': 43, 'S cone': 258, 'S d=2': 398, 'S equality, d+3 vertices, matching': 12, 'S equality, poles': 386, 'S exception E5': 2, 'S low degree': 646, 'S poles': 8014, 'S small': 65232}
+g6 embedded and verified: {'space': 823931, 'sphere': 823842, 'excluded': 93} failures: 0 random choices repeated: {'two points closer than 1e-5': 9} time 1520 s
+steps used: {'R K_{d-2} v P_5': 1, 'R book': 24, 'R clique and two vertices, common missing vertex': 2, 'R clique, free vertex': 62, 'R component with d-1 edges': 3, 'R component, simplex': 39, 'R component, two apexes': 1, 'S cone': 208, 'S d=2': 358, 'S equality, d+3 vertices, matching': 12, 'S equality, poles': 382, 'S exception E3': 2, 'S low degree': 662, 'S poles': 7685, 'S small': 64889}
+g6 embedded and verified: {'space': 823933, 'sphere': 823832, 'excluded': 101} failures: 0 random choices repeated: {'two points closer than 1e-5': 12} time 1522 s
+steps used: {'R book': 23, 'R book and one vertex, 0 of T': 1, 'R clique and two vertices, common missing vertex': 1, 'R clique, free vertex': 74, 'R clique, no free vertex, 0 of large degree': 2, 'R component with d-1 edges': 2, 'R component, simplex': 35, 'R component, two apexes': 2, 'S cone': 262, 'S d=2': 406, 'S equality exception 4,8': 2, 'S equality, d+3 vertices, matching': 16, 'S equality, poles': 406, 'S exception E5': 4, 'S low degree': 654, 'S poles': 7844, 'S small': 64946}
+g6 embedded and verified: {'space': 0, 'sphere': 116, 'excluded': 3} failures: 0 random choices repeated: {} time 30 s
+steps used: {'S d=2': 15, 'S low degree': 2, 'S poles': 15, 'S small': 69}
+g6 embedded and verified: {'space': 0, 'sphere': 119, 'excluded': 1} failures: 0 random choices repeated: {} time 30 s
+steps used: {'S d=2': 16, 'S low degree': 2, 'S poles': 16, 'S small': 68}
+g6 embedded and verified: {'space': 0, 'sphere': 114, 'excluded': 5} failures: 0 random choices repeated: {} time 30 s
+steps used: {'S cone': 1, 'S d=2': 8, 'S low degree': 6, 'S poles': 7, 'S small': 69}
+exit 0

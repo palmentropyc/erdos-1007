@@ -1,0 +1,1 @@
+d=5 edges <= 22 {'graphs': 16346, 'C': 29, 'B': 1, 'A': 4, 'low degree': 82, 'D graphs': 4021, 'D pairs': 21849, 'cone': 127, 'eq A, one more vertex': 4, 'eq C, matching': 31, 'eq C, K v P5': 1, 'eq C, K v K33': 1, 'eq B': 4, 'eq D pairs': 85358, 'eq D': 11638, 'eq cone': 136, 'eq D, 2d vertices': 1, 'eq low degree': 266} violations: {} 1 s

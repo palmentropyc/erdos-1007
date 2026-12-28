@@ -1,0 +1,2 @@
+g6 embedded and verified: {'space': 0, 'sphere': 42, 'excluded': 3} failures: 0 random choices repeated: {} time 0 s
+steps used: {'S cone': 1, 'S d=2': 25, 'S low degree': 7, 'S poles': 24, 'S small': 10}
